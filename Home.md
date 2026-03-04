@@ -1,5 +1,7 @@
 # Wiki for the [GeoClaw Users' Workshop](https://www.clawpack.org/geoclaw-users-2026/), March 19-20, 2026.
 
+For information about the workshop, please see the [main webpage](https://www.clawpack.org/geoclaw-users-2026/).
+
 ## Speakers
 
 See [the schedule](https://www.clawpack.org/geoclaw-users-2026/schedule/) for the speakers and titles.
