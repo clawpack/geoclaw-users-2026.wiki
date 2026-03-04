@@ -4,11 +4,11 @@
 
 See [the schedule](https://www.clawpack.org/geoclaw-users-2026/schedule/) for the speakers and titles.
 
-Speakers are invited to edit their wiki pages listed under [Speaker Pages](https://github.com/clawpack/geoclaw-users-2026/wiki/Speaker-Pages) to add more information about yourself, the talk, links to the slides or related papers, etc.
+Speakers are invited to edit their wiki pages listed under [[Speaker Wiki Pages]] to add more information about yourself, the talk, links to the slides or related papers, etc.
 
 ## Participants
 
-Completely optional, but if you would like to create a wiki page for yourself, please do so on the [Participant Pages](https://github.com/clawpack/geoclaw-users-2026/wiki/Participant-Pages). Others might like to see what GeoClaw-related projects you are doing,  and links to related papers, etc.
+Completely optional, but if you would like to create a wiki page for yourself, please do so on the [[Participant Wiki Pages]]. Others might like to see what GeoClaw-related projects you are doing,  and links to related papers, etc.
 
 
 
