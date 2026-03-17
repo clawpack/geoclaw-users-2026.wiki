@@ -1,4 +1,4 @@
-### Workshop info
+### Workshop wiki
 * [Home](Home)
 
 ### Personal wiki pages
