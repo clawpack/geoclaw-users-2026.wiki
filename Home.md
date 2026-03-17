@@ -12,5 +12,8 @@ Speakers are invited to edit their wiki pages listed under [[Speaker Wiki Pages]
 
 Completely optional, but if you would like to create a wiki page for yourself, please do so on the [[Participant Wiki Pages]]. Others might like to see what GeoClaw-related projects you are doing,  and links to related papers, etc.
 
+## Other wiki pages
+
+- [[Recent GeoClaw Changes]]
 
 
