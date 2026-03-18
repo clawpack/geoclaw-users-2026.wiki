@@ -1,6 +1,6 @@
 **Civil Engineer, Hydrologist, MSc. in Water Systems Modeling, MSc. in Oceanography, PhD Student Ocean Engineering (Fall 2026).**
 
-Affiliation: National Unit for Disaster Risk Management(UNGRD)-Colombia, Pacific Oceanographic and Hydrographic Research Center(DIMAR-CCCP)-Colombia, University of Rhode Island, EEUU.
+Affiliation: National Unit for Disaster Risk Management(UNGRD)-Colombia, Pacific Oceanographic and Hydrographic Research Center(DIMAR-CCCP)-Colombia, University of Rhode Island.
 Website: [Personal](https://www.linkedin.com/in/mar%C3%ADa-paula-aranzales-s%C3%A1nchez-047638163/)
 
 Some recent projects:
