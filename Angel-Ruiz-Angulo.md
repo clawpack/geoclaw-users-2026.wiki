@@ -1,4 +1,4 @@
-I am an Associate Professor in Physical Oceanography at the Institute of Earth Sciences at the University of Iceland (Háskóli Íslands). I am a physical oceanographer with a strong interest in geophysical fluid dynamics. My preferred approach to science is through observations—both in situ and remote sensing—which I then seek to explain using numerical models.
+I am an Associate Professor in Physical Oceanography at the Institute of Earth Sciences at the **University of Iceland (Háskóli Íslands)**. I am a physical oceanographer with a strong interest in geophysical fluid dynamics. My preferred approach to science is through observations, both _in-situ_ and remote sensing, which I then try find explanations of the physical mechanisms using numerical models.
 
 I have more than 10 years of experience studying tsunamis, beginning with an inspiring workshop organized by Lorena Barba in Valparaíso, Chile, in 2012.
 
