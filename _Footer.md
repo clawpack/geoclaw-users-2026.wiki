@@ -1,1 +1,1 @@
-.
+GeoClaw Workshop, March 19-20, 2026
