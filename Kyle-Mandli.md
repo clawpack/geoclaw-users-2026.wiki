@@ -16,5 +16,4 @@ Current GeoClaw interests:
 ## Talk
 Title: "Testing and Idealized Scenarios in GeoClaw"
 
-A brief intro to our new testing in GeoClaw and how to setup your own with some general best practices.
-Description: I am going to talk about the current state of testing in GeoClaw, plans for it, and ways you too can add tests.  This includes some ways to specify analytical topography (not from a topography file) and other setups for simplified scenarios.
+Description: A brief intro to our new testing in GeoClaw and how to setup your own with some general best practices.
