@@ -35,6 +35,8 @@ See also the [release notes](https://www.clawpack.org/releases.html) for recent 
 [GeoVista](https://geovista.readthedocs.io/en/latest/) for 3D plotting, e.g. for plotting inundation on 3D topography.
 So far this is only on the `pyvista` branch of `visclaw`, where it can be found in
 [$CLAW/visclaw/dev_pyvista](https://github.com/clawpack/visclaw/tree/pyvista/dev_pyvista).  (Click on this link to see the README file that has some links to examples.). Some other examples related to modeling Cascadia Subduction Zone earthquakes can be viewed [on this page](https://depts.washington.edu/ptha/CopesHubTsunamis/vis3d/).
+There is also [an example in the GeoClaw Tsunami Tutorial](https://rjleveque.github.io/geoclaw_tsunami_tutorial/gtt/topo/pyvista/) that includes a script that is fairly well
+documented. 
 
 - Some tools were added to `clawutil` to support parameter sweeps in Clawpack codes (to specify a set of runs to be done, perhaps in parallel) all with the same `setrun_case.py`, except for a few parameters that can be passed in via a `case` dictionary).  This is not well documented or illustrated yet, but there is one example in
 [$CLAW/clawutil/examples/clawmultip_advection_1d_example1](https://github.com/clawpack/clawutil/tree/master/examples/clawmultip_advection_1d_example1).
