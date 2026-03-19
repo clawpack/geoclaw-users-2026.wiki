@@ -6,7 +6,7 @@ Recent projects and collaborations:
 
 * [The Multi-Segment Complexity of the 2024 Mw 7.5 Noto Peninsula Earthquake Governs Tsunami Generation](https://doi.org/10.1029/2024GL109790)
 * [Linked and fully coupled 3D earthquake dynamic rupture and tsunami modeling for the Húsavík–Flatey Fault Zone in North Iceland](https://doi.org/10.5194/se-15-251-2024)
-* [Towards tsunami early-warning with Distributed Acoustic Sensing: Expected seafloor strains induced by tsunamis](https://doi.org/10.22541/essoar.174413358.84301854/v1) [in press]
+* [Towards tsunami early-warning with Distributed Acoustic Sensing: Expected seafloor strains induced by tsunamis](https://doi.org/10.1007/s00024-026-03940-1)
 * [Hellenic Arc tsunami generation from Mw8+ 3D margin-wide dynamic rupture earthquake scenarios](https://doi.org/10.31223/X52X6M) [preprint]
 * [Real-time probabilistic tsunami forecasting in Cascadia from sparse offshore pressure observations]( 	
 https://doi.org/10.48550/arXiv.2603.14966) [preprint]
