@@ -16,4 +16,4 @@ Current GeoClaw interests:
 ## Talk
 Title: "Analytic and unit tests of GeoClaw"
 
-Description: I am going to talk about the current state and future plans for analytic (prescribed) input and testing in GeoClaw.
+Description: I am going to talk about the current state of testing in GeoClaw, plans for it, and ways you too can add tests.  This includes some ways to specify analytical topography (not from a topography file) and other setups for simplified scenarios.
