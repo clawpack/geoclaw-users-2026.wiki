@@ -44,5 +44,3 @@ This has recently been used for several projects to loop over a set of dtopofile
 
 - **Storm surge** capabilities have been expanded to include more types of parameterized storms and finally a robust way to include storm fields output on 2D grids.  This includes output from other sources such as [Oceanweather Inc.](https://www.oceanweather.com), [WRF](https://www.mmm.ucar.edu/models/wrf), [ECMWF](https://www.ecmwf.int) and climate codes supporting NetCDF and Oceanweather's ASCII format.  This coincided with the addition of a number of tools to better handle NetCDF files overall, which also positively impacted NetCDf topography.  There were also a number of enhancements to deal with the interpolation needed onto the AMR grids and to only apply the input fields into a limited time and spatial region.  There are plans to expand this feature, and implement these for parameterized storms as well.
 
-
-- 
