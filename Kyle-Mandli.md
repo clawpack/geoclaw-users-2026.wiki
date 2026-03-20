@@ -14,6 +14,6 @@ Current GeoClaw interests:
 - Sustainability (of the code kind)
 
 ## Talk
-Title: "From Examples to Experiments: Reproducible Workflows in GeoClaw"
+Title: ["From Examples to Experiments: Reproducible Workflows in GeoClaw"](https://kylemandli.com/geoclaw-testing-talk/)
 
 Description: How you can make it easier to trust, reuse, and scale your GeoClaw runs.
