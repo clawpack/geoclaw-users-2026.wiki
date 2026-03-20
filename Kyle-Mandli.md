@@ -16,4 +16,4 @@ Current GeoClaw interests:
 ## Talk
 Title: "From Examples to Experiments: Reproducible Workflows in GeoClaw"
 
-Description: A brief intro to our new testing in GeoClaw and how to setup your own with some general best practices.
+Description: How you can make it easier to trust, reuse, and scale your GeoClaw runs.
