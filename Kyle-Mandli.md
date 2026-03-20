@@ -14,6 +14,6 @@ Current GeoClaw interests:
 - Sustainability (of the code kind)
 
 ## Talk
-Title: "Testing and Idealized Scenarios in GeoClaw"
+Title: "From Examples to Experiments: Testing and Scenario Workflows in GeoClaw - Reproducibility, pytest, and synthetic scenarios"
 
 Description: A brief intro to our new testing in GeoClaw and how to setup your own with some general best practices.
